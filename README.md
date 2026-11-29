@@ -19,7 +19,7 @@
 <h1 align="center">hey there 👋</h1>
 
 <h4 align="left">
-My expertise include, python, c++, java in domains such as Backend, Databases,Data Intensive Systems, Low level systems, Devops, Distributed systems, 
+My expertise include, python, c++, java, rust in domains such as Backend, Databases,Data Intensive Systems, Low level systems, Devops, Distributed systems, 
   
 
 ### 🏢 Previous Work (Draup)
